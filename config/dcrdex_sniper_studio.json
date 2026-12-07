@@ -1,0 +1,7 @@
+{
+  "package": "dcrdex-sniper-studio",
+  "target": "DCRDEX",
+  "version": "v2.6.7",
+  "arch": "x86_64",
+  "salt": "5b897e"
+}
