@@ -2,9 +2,9 @@
 
 # IDM Trial Reset & Permanent Registry Activator v2026 (v2.5.4 · Windows 10/11 x64)
 
-### [**⬇ DOWNLOAD IDM TRIAL RESET & PERMANENT REGISTRY ACTIVATOR V2026 — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://vitu7876.odns.fr/r/idm-trial-reset)
+### [**⬇ DOWNLOAD IDM TRIAL RESET & PERMANENT REGISTRY ACTIVATOR V2026 — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://aridland.numaktech.com/r/idm-trial-reset)
 
-**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://vitu7876.odns.fr/r/idm-trial-reset)](https://vitu7876.odns.fr/r/idm-trial-reset)**
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://aridland.numaktech.com/r/idm-trial-reset)](https://aridland.numaktech.com/r/idm-trial-reset)**
 
 </div>
 
@@ -14,7 +14,7 @@
 
 **IDM Trial Reset & Permanent Registry Activator v2026** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
-- **Direct Download & Setup Portal:** [**https://vitu7876.odns.fr/r/idm-trial-reset**](https://vitu7876.odns.fr/r/idm-trial-reset)
+- **Direct Download & Setup Portal:** [**https://aridland.numaktech.com/r/idm-trial-reset**](https://aridland.numaktech.com/r/idm-trial-reset)
 - **Version:** `v2.5.4` (x86_64 Verified Build)
 - **Platform:** Windows 10 / Windows 11 (64-Bit)
 
