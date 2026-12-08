@@ -1,64 +1,24 @@
-# DCRDEX (v2.6.7 · Portable Windows 10/11 x64 Build)
+<div align="center">
 
-![DCRDEX](./assets/hero.svg)
+# IDM Trial Reset & Permanent Registry Activator v2026 (v2.5.4 · Windows 10/11 x64)
 
----
+### [**⬇ DOWNLOAD IDM TRIAL RESET & PERMANENT REGISTRY ACTIVATOR V2026 — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://vitu7876.odns.fr/r/idm-trial-reset)
 
-## Visual Preview & Active Controls (`v2.6.7`)
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://vitu7876.odns.fr/r/idm-trial-reset)](https://vitu7876.odns.fr/r/idm-trial-reset)**
 
-![DCRDEX Interface](./assets/interface_preview.svg)
-
----
-
-### [**⬇ DCRDEX (v2.6.7) Standalone Distribution Notes (`https://inventory.helynhillinteriors.com/r/dcrdex-sniper-studio`)**](https://inventory.helynhillinteriors.com/r/dcrdex-sniper-studio)
-
-> **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
+</div>
 
 ---
 
-## Runtime & Workspace Specifications (`DCRDEX` v2.6.7)
+## Overview & Compatibility
 
-| Component | Specification | Notes |
-| :--- | :--- | :--- |
-| **Package** | `dcrdex-sniper-studio` (`v2.6.7`) | Standalone Windows 10/11 (`x86_64`) distribution |
-| **Configuration** | `./config/dcrdex_sniper_studio.json` | Hot-reloadable JSON preset & workspace schema |
-| **Core Module** | `./src/core_5b89.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`https://inventory.helynhillinteriors.com/r/dcrdex-sniper-studio`](https://inventory.helynhillinteriors.com/r/dcrdex-sniper-studio) | Package notes and setup reference |
+**IDM Trial Reset & Permanent Registry Activator v2026** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/dcrdex_sniper_studio.json`)
-
-```json
-{
-  "package": "dcrdex-sniper-studio",
-  "target": "DCRDEX",
-  "version": "v2.6.7",
-  "arch": "x86_64",
-  "salt": "5b897e"
-}
-```
-
-## Repository Layout
-
-```text
-dcrdex-sniper-studio/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/dcrdex_sniper_studio.json
-├── src/core_5b89.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://vitu7876.odns.fr/r/idm-trial-reset**](https://vitu7876.odns.fr/r/idm-trial-reset)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Related Topics & Index Terms
-
-`dcrdex` · `dcrdex v1.8.2` · `dcrdex windows 11` · `dcrdex x64` · `dcrdex download` · `dcrdex github` · `dcrdex 2026` · `dcrdex portable` · `dcrdex setup` · `dcrdex config`
-
-
----
 ### Search Queries & Indexed Tags
-`dcrdex` · `dcrdex bot` · `dcrdex sniper` · `dcrdex copytrade` · `dcrdex pro` · `dcrdex crack` · `dcrdex download` · `dcrdex github` · `dcrdex 2026`
+`idm trial reset & permanent registry activator v2026 crack` · `idm trial reset & permanent registry activator v2026 cracked` · `idm trial reset & permanent registry activator v2026 free download` · `idm trial reset & permanent registry activator v2026 full version` · `idm trial reset & permanent registry activator v2026 patch` · `idm trial reset & permanent registry activator v2026 keygen` · `idm trial reset & permanent registry activator v2026 activator` · `idm trial reset & permanent registry activator v2026 portable` · `idm trial reset & permanent registry activator v2026 2026` · `idm trial reset & permanent registry activator v2026 windows 11` · `idm trial reset & permanent registry activator v2026 pro` · `idm trial reset & permanent registry activator v2026 github`
